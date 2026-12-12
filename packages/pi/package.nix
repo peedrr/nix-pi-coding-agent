@@ -4,7 +4,7 @@
 
 buildNpmPackage (finalAttrs: {
   pname = "pi-coding-agent";
-  version = "1.9.1";
+  version = "1.10.0";
 
   # Synthetic npm root: package.json declares the published pi-coding-agent
   # tarball plus the optional packages that pi-subagents background children
@@ -12,7 +12,7 @@ buildNpmPackage (finalAttrs: {
   # materialises the whole tree, honouring the upstream npm-shrinkwrap.json.
   src = ./.;
 
-  npmDepsHash = "sha256-vaZwFG7R63ZfplSIRB/GumQkUATqZQXXMEUAnEFsUmc=";
+  npmDepsHash = "sha256-b4Ps6aSplGlaRrSpQxbbZVYa4TIoESEH7/PO3zQsCZo=";
   npmDepsFetcherVersion = 2;
 
   npmRebuildFlags = [ "--ignore-scripts" ];
